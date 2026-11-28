@@ -146,7 +146,8 @@ function createRow(credit = '', value = '') {
   return tr;
 }  function truncateTo(num, digits) {
     const factor = Math.pow(10, digits);
-    return Math.floor(num * factor) / factor;
+    // small epsilon so values like 2.8 (stored as 2.7999...) are not cut to 2.79
+    return Math.floor(num * factor + 1e-9) / factor;
   }
 
   function formatNumber(num, digits = 2) {

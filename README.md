@@ -65,12 +65,12 @@ Open `http://localhost:8000`. Opening `index.html` directly in a browser should 
 
 ## Results
 
-Entered on the live page in Chrome, 28 November 2026:
+Entered on the live page in Chrome, 28 November 2026 (the second case was checked again locally after the truncation fix):
 
 | Input (hours, grade) | Previous CGPA, hours | Semester GPA | Cumulative GPA |
 |---|---|---|---|
 | (3, 92), (3, 85), (2, 3.4) | 3.2, 60 | 3.43 | 3.22 |
-| (3, 76) | none | 2.79 (see Limitations) | not shown |
+| (3, 76) | none | 2.80 | not shown |
 
 ## What was checked, and what is not verified
 
@@ -80,7 +80,6 @@ Entered on the live page in Chrome, 28 November 2026:
 
 ## Limitations
 
-- A result can show 0.01 too low because of floating-point truncation. One 3-hour course at 76% shows 2.79, while the detail line shows 2.800.
 - The regulation text on the page says GPA is calculated to the nearest two decimals; the calculator cuts the extra decimals instead.
 - A percentage of 4 or less is read as grade points. Percentages above 100 are accepted.
 - Only Western digits (0-9) can be typed; Arabic-Indic digits are removed.
