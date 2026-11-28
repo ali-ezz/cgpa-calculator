@@ -13,8 +13,8 @@ Thank you for contributing to this repository.
 
 ## Issue reports
 
-- Use the bug report template for reproducible problems.
-- Use the feature request template for desired enhancements.
+- For a bug, include the values you entered, the result shown and your browser.
+- For a feature request, explain why it is useful.
 
 ## Pull request expectations
 
